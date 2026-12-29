@@ -28,3 +28,4 @@ real skill.
 - [ ] 03 Input/output: `scanf`, reading a number and printing it back
 - [ ] 04 If/else: odd or even, pass or fail
 - [ ] 05 Loops: `for` and `while`, multiplication table
+-2026-12-29:创建仓库，上传了前5课的代码
